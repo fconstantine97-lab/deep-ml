@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-02T09:43:11.975Z",
+  "generated_at": "2026-12-01T10:51:52.029Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -133,6 +133,17 @@
       "last_pushed_at": "2026-11-02T09:43:11.113Z",
       "language": "python",
       "lines": 11
+    },
+    "math:34": {
+      "kind": "math",
+      "id": "34",
+      "title": "Least Squares and the Normal Equations",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/34",
+      "path": "math/0034-least-squares-and-the-normal-equations",
+      "first_solved_at": "2026-12-01T10:51:50.932Z",
+      "last_pushed_at": "2026-12-01T10:51:50.932Z"
     }
   }
 }
